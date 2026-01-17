@@ -1,0 +1,6 @@
+model/*
+checkpoints/*
+data/*.jsonl
+out/
+dataset/*.jsonl
+train/__pycache__/
